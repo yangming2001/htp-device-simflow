@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+sim_summary.*
+sim_dashboard.*
+*.log

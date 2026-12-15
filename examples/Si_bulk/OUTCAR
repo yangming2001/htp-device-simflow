@@ -1,0 +1,12 @@
+   NSW    =     20    number of steps for IOM
+   ICHARG =      2    charge: 1-file 2-atom 10-const
+ Iteration      1(   1)
+ aborting loop because EDIFF is reached
+ E-fermi :   5.4321     XC(G=0):  -10.1234
+  free  energy   TOTEN  =       -10.842100 eV
+ POSITION                                       TOTAL-FORCE (eV/Angst)
+ -----------------------------------------------------------------------------------
+      0.00000      0.00000      0.00000         0.001200      0.000500     -0.000800
+ -----------------------------------------------------------------------------------
+ reached required accuracy - stopping structural energy minimisation
+ General timing and accounting informations for this job:
