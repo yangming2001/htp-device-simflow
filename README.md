@@ -17,11 +17,13 @@ A zero-dependency, production-ready Python framework for high-throughput first-p
 
 ### Quick Start
 
-```bash
+bash
 # Run full inspection, reporting, and dashboard generation on demo dataset
 python3 simflow.py all -d examples
 
 ---
+
+<a id="chinese"></a>
 
 ## 中文
 
@@ -36,6 +38,8 @@ python3 simflow.py all -d examples
 
 ### 快速上手
 
-```bash
+bash
 # 基于内置公开测试样例运行状态扫描、报表导出与看板生成全流程
 python3 simflow.py all -d examples
+
+```
